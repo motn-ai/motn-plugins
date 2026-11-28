@@ -1,0 +1,11 @@
+{
+  "name": "motn",
+  "owner": { "name": "Motn", "url": "https://www.motn.ai" },
+  "plugins": [
+    {
+      "name": "motn",
+      "source": "./claude",
+      "description": "Make video ads in your Motn account from a conversation with Claude."
+    }
+  ]
+}

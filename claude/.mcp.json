@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "motn": { "type": "http", "url": "https://www.motn.ai/api/mcp" }
+  }
+}

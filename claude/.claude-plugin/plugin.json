@@ -1,0 +1,15 @@
+{
+  "name": "motn",
+  "displayName": "Motn",
+  "version": "1.0.0",
+  "description": "Make video ads from a conversation: Claude builds images, clips and motion design on your Motn canvas, looks at the frames, fixes them, adapts sizes and languages, and renders the MP4.",
+  "author": { "name": "Motn", "url": "https://www.motn.ai" },
+  "homepage": "https://www.motn.ai/mcp",
+  "license": "MIT",
+  "keywords": ["video ads", "motion design", "creative", "marketing", "ua creatives"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://www.motn.ai/connect",
+  "supportUrl": "https://www.motn.ai/connect",
+  "privacyPolicyUrl": "https://www.motn.ai/privacy",
+  "termsOfServiceUrl": "https://www.motn.ai/terms"
+}
