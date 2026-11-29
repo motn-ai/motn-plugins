@@ -1,6 +1,10 @@
 # Motn for Claude
 
-Make video ads from a conversation. This plugin connects Claude to your [Motn](https://www.motn.ai) account and teaches it how to work there: Claude builds images, video clips and motion design on your canvas, looks at the frames before it says anything is done, fixes what is wrong, adapts the ad to other sizes and languages, and renders the MP4.
+AI motion designer. Make video ads in Claude: one prompt in, a canvas and a finished ad out. This plugin connects Claude to your [Motn](https://www.motn.ai) account and teaches it how to work there: Claude builds images, video clips and motion design on your canvas, looks at the frames before it says anything is done, fixes what is wrong, adapts the ad to other sizes and languages, and renders the MP4.
+
+## Our secret sauce: Code Motion
+
+Describe the motion and Motn writes it as code. Type stays sharp at every size, every number becomes a slider, and a new language or format is a re-render, not a redo. That is why "Adapt it to square and 16:9, add German, render them all" comes back as finished ads.
 
 ## What is in it
 

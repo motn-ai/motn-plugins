@@ -2,7 +2,7 @@
   "name": "motn",
   "displayName": "Motn",
   "version": "1.0.0",
-  "description": "Make video ads from a conversation: Claude builds images, clips and motion design on your Motn canvas, looks at the frames, fixes them, adapts sizes and languages, and renders the MP4.",
+  "description": "AI motion designer. Make video ads in Claude: one prompt in, a canvas and a finished ad out. Motion is written as code (Code Motion), so a new language or format is a re-render, not a redo.",
   "author": { "name": "Motn", "url": "https://www.motn.ai" },
   "homepage": "https://www.motn.ai/mcp",
   "license": "MIT",
